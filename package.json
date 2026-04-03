@@ -1,0 +1,20 @@
+{
+  "name": "gitmood",
+  "version": "1.0.0",
+  "description": "🎭 Analyze the sentiment of your git commits — beautiful terminal charts of your team's mood over time",
+  "main": "src/index.js",
+  "bin": {
+    "gitmood": "./bin/gitmood.js"
+  },
+  "scripts": {
+    "start": "node bin/gitmood.js",
+    "test": "node bin/gitmood.js --last 50"
+  },
+  "keywords": ["git", "sentiment", "mood", "commits", "cli", "analytics", "terminal", "visualization"],
+  "author": "nadonghuang",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "files": ["bin/", "src/", "README.md", "LICENSE"]
+}
